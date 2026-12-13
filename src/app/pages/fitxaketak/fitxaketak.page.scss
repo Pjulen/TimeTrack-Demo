@@ -1,0 +1,69 @@
+ion-title {
+  text-align: center;
+  width: 100%;
+}
+
+.fitxaketak-wrapper {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.button-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.action-btn {
+  font-size: 1.1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.emoji {
+  margin-right: 8px;
+  color: black;
+}
+
+.card {
+  background: white;
+  width: 100%;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+@media (min-width: 768px) {
+  .fitxaketak-wrapper {
+    margin-top: 20px;
+    padding: 0 20px;
+    align-items: center;
+  }
+
+  .card, .button-group {
+    max-width: 700px;
+    width: 100%;
+  }
+
+  .action-btn {
+    font-size: 1rem;
+    padding: 12px;
+  }
+
+  ion-content {
+    display: flex;
+    justify-content: center;
+  }
+}

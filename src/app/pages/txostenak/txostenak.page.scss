@@ -1,0 +1,48 @@
+.txostenak-content {
+  --background: linear-gradient(to bottom right, #ede7f6, #e1f5fe);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 30px;
+}
+
+.txostenak-wrapper {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.txosten-card,
+.txostena-summary {
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  background-color: #fff;
+}
+
+ion-item {
+  --border-color: #ccc;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  --background: #fdfdfd;
+}
+
+.fitxaketa-list {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 768px) {
+  .txostenak-wrapper {
+    padding: 32px;
+  }
+
+  .txosten-card,
+  .txostena-summary,
+  .fitxaketa-list {
+    padding: 16px;
+  }
+}

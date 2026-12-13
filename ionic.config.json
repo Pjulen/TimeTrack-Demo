@@ -1,0 +1,7 @@
+{
+  "name": "TimeTrack",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

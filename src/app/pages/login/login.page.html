@@ -1,0 +1,18 @@
+<ion-content class="ion-padding login-content">
+  <div class="login-wrapper">
+    <img src="assets/logo.png" alt="App Logo" class="logo-img" />
+
+    <ion-card class="login-card">
+      <ion-card-content>
+        <ion-input [(ngModel)]="emaila" placeholder="Emaila" type="email"></ion-input>
+        <ion-input [(ngModel)]="pasahitza" placeholder="Pasahitza" type="password"></ion-input>
+
+        <ion-button expand="full" color="primary" (click)="onLogin()">Sartu</ion-button>
+
+        <ion-button fill="clear" routerLink="/register">
+          Ez daukazu konturik? Erregistratu!
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

@@ -1,0 +1,20 @@
+<ion-content class="ion-padding register-content">
+  <div class="register-wrapper">
+    <img src="assets/logo.png" alt="App Logo" class="logo-img" />
+
+    <ion-card class="register-card">
+      <ion-card-content>
+        <ion-input [(ngModel)]="izena" placeholder="Izena"></ion-input>
+        <ion-input [(ngModel)]="abizena" placeholder="Abizena"></ion-input>
+        <ion-input [(ngModel)]="emaila" placeholder="Emaila" type="email"></ion-input>
+        <ion-input [(ngModel)]="pasahitza" placeholder="Pasahitza" type="password"></ion-input>
+
+        <ion-button expand="full" color="primary" (click)="onRegister()">Erregistratu</ion-button>
+
+        <ion-button fill="clear" routerLink="/login">
+          Badaukazu kontua? Saioa hasi!
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

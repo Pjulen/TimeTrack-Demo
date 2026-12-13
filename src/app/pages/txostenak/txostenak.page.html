@@ -1,0 +1,50 @@
+<ion-content class="ion-padding txostenak-content">
+  <div class="txostenak-wrapper">
+    <ion-card class="txosten-card">
+      <ion-card-content>
+        <ion-item>
+          <ion-label position="stacked">📅 Hasiera data</ion-label>
+          <ion-datetime presentation="date" [(ngModel)]="hasieraData"></ion-datetime>
+        </ion-item>
+
+        <ion-item>
+          <ion-label position="stacked">📅 Amaiera data</ion-label>
+          <ion-datetime presentation="date" [(ngModel)]="amaieraData"></ion-datetime>
+        </ion-item>
+
+        <ion-button expand="full" (click)="lortuTxostena()">Txostena sortu</ion-button>
+
+        <ion-text color="danger" *ngIf="error">
+          <p>{{ error }}</p>
+        </ion-text>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card *ngIf="txostenaSortuta" class="txostena-summary">
+      <ion-card-header>
+        <ion-card-title>🕒 Orduak lan eginda: {{ orduakLan }} ordu</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-button expand="full" (click)="deskargatuPDF()">📥 Deskargatu PDF</ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-list *ngIf="fitxaketak.length > 0" class="fitxaketa-list">
+      <ion-list-header>
+        Fitxaketak
+      </ion-list-header>
+
+      <ion-item *ngFor="let fitxa of fitxaketak.slice().reverse()">
+        <ion-icon
+          [name]="fitxa.mota === 'sarrera' ? 'log-in-outline' : 'log-out-outline'"
+          slot="start"
+        ></ion-icon>
+        <ion-label>
+          <h2>{{ fitxa.mota | titlecase }}</h2>
+          <p>{{ fitxa.noiz | date: 'short' }}</p>
+          <p>Lat: {{ fitxa.kokapena_lat }} | Lon: {{ fitxa.kokapena_lon }}</p>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+  </div>
+</ion-content>
